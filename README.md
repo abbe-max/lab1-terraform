@@ -31,7 +31,7 @@ Projektet innehåller en GitHub Actions-pipeline som kör:
 ![Terraform plan](screenshots/pipeline-plan.png)
 
 ### VM i GCP Console
-Lägg in screenshot här om VM:n har skapats.
+![VM i GCP Console](screenshots/vm-gcp.png)
 
 ## Notering om GCP-access
 Terraform-konfigurationen validerar korrekt och GitHub Actions-pipelinen går igenom. När jag körde `terraform apply` lokalt blockerades skapandet av VM och backup policy av otillräckliga GCP-rättigheter i projektet.
