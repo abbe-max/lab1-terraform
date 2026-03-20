@@ -56,7 +56,7 @@ jobs:
         run: |
           cat > terraform.tfvars <<EOF
           project_id = "chas-devsecops-2026"
-          region     = "europe-north1"
+          region     = "europe-west1"
           student_id = "abdulghani-fkhir"
           EOF
 

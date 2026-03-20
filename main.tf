@@ -1,4 +1,9 @@
 terraform {
+  backend "gcs" {
+    bucket = "abdulghani-fkhir-lab1-tfstate"
+    prefix = "lab1"
+  }
+
   required_providers {
     google = {
       source  = "hashicorp/google"

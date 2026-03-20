@@ -10,6 +10,11 @@ terraform init
 terraform plan
 terraform apply
 
+## Hur man tar bort resurser
+För att ta bort resurserna i GCP kör:
+
+terraform destroy
+
 ## Säkerhetsbeslut
 Jag använder `ufw` för att begränsa inkommande trafik och bara tillåta det som behövs, till exempel SSH. Jag använder `fail2ban` för att minska risken för brute force-attacker mot inloggningstjänster. Jag använder också `unattended-upgrades` för att automatiskt installera säkerhetsuppdateringar så att servern hålls uppdaterad.
 
@@ -33,5 +38,5 @@ Projektet innehåller en GitHub Actions-pipeline som kör:
 ### VM i GCP Console
 ![VM i GCP Console](screenshots/vm-gcp.png)
 
-## Notering om GCP-access
-Terraform-konfigurationen validerar korrekt och GitHub Actions-pipelinen går igenom. När jag körde `terraform apply` lokalt blockerades skapandet av VM och backup policy av otillräckliga GCP-rättigheter i projektet.
+## Notering
+Terraform-konfigurationen validerar korrekt, GitHub Actions-pipelinen går igenom och VM:n har skapats i Google Cloud Console.
